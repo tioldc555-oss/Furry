@@ -46,3 +46,4 @@ jobs:
         with:
           name: FurrySkins-1.21.11
           path: ${{ env.PROJECT_DIR }}/build/libs/*.jar
+          
